@@ -9,20 +9,27 @@ namespace Laba3
     {
         public void Parse(Text text)
         {
-            if (text == null || string.IsNullOrWhiteSpace(text.RawContent))
+            if (text == null)
             {
                 return;
             }
 
-            var rawSentences = Regex.Split(text.RawContent.Trim(), @"(?<=[.!?])\s+");
+            if (string.IsNullOrWhiteSpace(text.RawContent))
+            {
+                text.Sentences = new List<string>();
+                text.Words = new List<string>();
+                return;
+            }
+
+            var rawSentences = Regex.Split(text.RawContent.Trim(), @"(?<=[.!?…])\s+");
             text.Sentences = rawSentences
                 .Where(s => !string.IsNullOrWhiteSpace(s))
                 .Select(s => s.Trim())
                 .ToList();
 
-            var tokens = Regex.Split(text.RawContent.ToLowerInvariant(), @"[^a-zа-яё0-9]+");
+            var tokens = Regex.Split(text.RawContent.ToLowerInvariant(), @"[^a-zа-яё]+");
             text.Words = tokens
-                .Where(w => !string.IsNullOrWhiteSpace(w))
+                .Where(w => w.Length > 1)
                 .ToList();
         }
     }

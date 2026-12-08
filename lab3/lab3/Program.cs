@@ -23,6 +23,12 @@ namespace Laba3
             }
 
             string content = File.ReadAllText(inputPath, Encoding.UTF8);
+            if (string.IsNullOrWhiteSpace(content))
+            {
+                Console.WriteLine("Input file is empty.");
+                return;
+            }
+
             var text = new Text(content);
 
             var parser = new TextParser();

@@ -51,5 +51,25 @@ namespace Laba3
                 .Where(w => !_stopWords.Contains(w))
                 .ToList();
         }
+
+        public Dictionary<string, int> GetWordFrequencies(Text text)
+        {
+            var filtered = GetFilteredWords(text);
+            return filtered
+                .GroupBy(w => w)
+                .OrderByDescending(g => g.Count())
+                .ThenBy(g => g.Key)
+                .ToDictionary(g => g.Key, g => g.Count());
+        }
+
+        public int GetTotalWordCount(Text text)
+        {
+            return text?.Words?.Count ?? 0;
+        }
+
+        public int GetSentenceCount(Text text)
+        {
+            return text?.Sentences?.Count ?? 0;
+        }
     }
 }

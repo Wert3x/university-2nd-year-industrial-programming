@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Xml.Linq;
 
 namespace Laba3
 {
@@ -70,6 +71,28 @@ namespace Laba3
         public int GetSentenceCount(Text text)
         {
             return text?.Sentences?.Count ?? 0;
+        }
+
+        public void ExportToXml(Text text, string outputPath)
+        {
+            var frequencies = GetWordFrequencies(text);
+
+            var root = new XElement("AnalysisResult",
+                new XElement("SentenceCount", GetSentenceCount(text)),
+                new XElement("TotalWords", GetTotalWordCount(text)),
+                new XElement("FilteredWordsCount", GetFilteredWords(text).Count),
+                new XElement("Words",
+                    frequencies.Select(pair =>
+                        new XElement("Word",
+                            new XAttribute("value", pair.Key),
+                            new XAttribute("count", pair.Value)
+                        )
+                    )
+                )
+            );
+
+            var document = new XDocument(new XDeclaration("1.0", "utf-8", "yes"), root);
+            document.Save(outputPath);
         }
     }
 }

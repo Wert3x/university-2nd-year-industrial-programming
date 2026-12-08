@@ -10,7 +10,7 @@ namespace CatAndMouse
             Game.InputFile = ChooseInputFile();
             Game game = new Game();
             game.Run();
-            Console.WriteLine("Симуляция завершена. Результаты записаны в файл: {0}", Game.OutputFile);
+            Console.WriteLine("Simulation is over. Results are in file: {0}", Game.OutputFile);
         }
 
         private static string ChooseInputFile()
@@ -18,17 +18,17 @@ namespace CatAndMouse
             string[] files = Directory.GetFiles(Directory.GetCurrentDirectory(), "*ChaseData*");
             if (files.Length == 0)
             {
-                Console.WriteLine("Файлы ChaseData не найдены, использую {0}", Game.InputFile);
+                Console.WriteLine("ChaseData files not found. default: {0}", Game.InputFile);
                 return Game.InputFile;
             }
 
-            Console.WriteLine("Выберите входной файл:");
+            Console.WriteLine("Choose input file:");
             for (int i = 0; i < files.Length; i++)
             {
                 Console.WriteLine("  {0}. {1}", i + 1, Path.GetFileName(files[i]));
             }
-            Console.WriteLine("  0. По умолчанию ({0})", Game.InputFile);
-            Console.Write("Ваш выбор: ");
+            Console.WriteLine("  0. Default ({0})", Game.InputFile);
+            Console.Write("Your pick: ");
 
             string answer = Console.ReadLine();
             int choice;

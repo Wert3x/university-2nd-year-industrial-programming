@@ -1,0 +1,15 @@
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\bin\Debug\net10.0\Practice.exe
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\bin\Debug\net10.0\Practice.deps.json
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\bin\Debug\net10.0\Practice.runtimeconfig.json
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\bin\Debug\net10.0\Practice.dll
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\bin\Debug\net10.0\Practice.pdb
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\Practice.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\Practice.AssemblyInfoInputs.cache
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\Practice.AssemblyInfo.cs
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\Practice.csproj.CoreCompileInputs.cache
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\Practice.sourcelink.json
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\Practice.dll
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\refint\Practice.dll
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\Practice.pdb
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\Practice.genruntimeconfig.cache
+D:\Projects\university-2nd-year-industrial-programming\Practice Work\Practice\obj\Debug\net10.0\ref\Practice.dll

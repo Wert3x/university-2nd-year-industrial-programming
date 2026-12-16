@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<AnalysisResult>
+  <SentenceCount>6</SentenceCount>
+  <TotalWords>89</TotalWords>
+  <FilteredWordsCount>66</FilteredWordsCount>
+  <Words>
+    <Word value="баночка" count="1" />
+    <Word value="безопасный" count="1" />
+    <Word value="берега" count="1" />
+    <Word value="варенье" count="1" />
+    <Word value="варенья" count="1" />
+    <Word value="верхней" count="1" />
+    <Word value="выяснилось" count="1" />
+    <Word value="доели" count="1" />
+    <Word value="дождь" count="1" />
+    <Word value="доплыли" count="1" />
+    <Word value="дотянуться" count="1" />
+    <Word value="зальёт" count="1" />
+    <Word value="игру" count="1" />
+    <Word value="иначе" count="1" />
+    <Word value="итоге" count="1" />
+    <Word value="карамелька" count="1" />
+    <Word value="кафе" count="1" />
+    <Word value="клад" count="1" />
+    <Word value="кладом" count="1" />
+    <Word value="компот" count="1" />
+    <Word value="корабль" count="1" />
+    <Word value="коржик" count="1" />
+    <Word value="котополисе" count="1" />
+    <Word value="котята" count="1" />
+    <Word value="кухню" count="1" />
+    <Word value="мелкий" count="1" />
+    <Word value="минут" count="1" />
+    <Word value="море" count="1" />
+    <Word value="мостик" count="1" />
+    <Word value="накрыли" count="1" />
+    <Word value="напомнил" count="1" />
+    <Word value="обратно" count="1" />
+    <Word value="отбирать" count="1" />
+    <Word value="открыть" count="1" />
+    <Word value="отменился" count="1" />
+    <Word value="отправились" count="1" />
+    <Word value="папа" count="1" />
+    <Word value="печеньем" count="1" />
+    <Word value="пиратским" count="1" />
+    <Word value="плавание" count="1" />
+    <Word value="пледом" count="1" />
+    <Word value="площадку" count="1" />
+    <Word value="подушек" count="1" />
+    <Word value="полке" count="1" />
+    <Word value="полосу" count="1" />
+    <Word value="помог" count="1" />
+    <Word value="помощи" count="1" />
+    <Word value="построить" count="1" />
+    <Word value="поход" count="1" />
+    <Word value="пошёл" count="1" />
+    <Word value="правило" count="1" />
+    <Word value="предложил" count="1" />
+    <Word value="препятствий" count="1" />
+    <Word value="пришёл" count="1" />
+    <Word value="пути" count="1" />
+    <Word value="пьём" count="1" />
+    <Word value="сдвинули" count="1" />
+    <Word value="сделать" count="1" />
+    <Word value="собрали" count="1" />
+    <Word value="спрятан" count="1" />
+    <Word value="стулья" count="1" />
+    <Word value="убираем" count="1" />
+    <Word value="устроить" count="1" />
+    <Word value="утром" count="1" />
+    <Word value="флот" count="1" />
+    <Word value="чай" count="1" />
+  </Words>
+</AnalysisResult>

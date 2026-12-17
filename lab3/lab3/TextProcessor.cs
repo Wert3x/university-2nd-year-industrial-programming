@@ -76,6 +76,7 @@ namespace Laba3
         public void ExportToXml(Text text, string outputPath)
         {
             var frequencies = GetWordFrequencies(text);
+            var concordance = text?.BuildConcordance() ?? new Dictionary<string, ConcordanceEntry>();
 
             var root = new XElement("AnalysisResult",
                 new XElement("SentenceCount", GetSentenceCount(text)),
@@ -88,6 +89,17 @@ namespace Laba3
                             new XAttribute("count", pair.Value)
                         )
                     )
+                ),
+                new XElement("Concordance",
+                    concordance
+                        .OrderBy(pair => pair.Key, StringComparer.OrdinalIgnoreCase)
+                        .Select(pair =>
+                            new XElement("Entry",
+                                new XAttribute("word", pair.Key),
+                                new XAttribute("count", pair.Value.Count),
+                                new XAttribute("lines", string.Join(" ", pair.Value.LineNumbers))
+                            )
+                        )
                 )
             );
 

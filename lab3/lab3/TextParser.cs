@@ -16,10 +16,15 @@ namespace Laba3
 
             if (string.IsNullOrWhiteSpace(text.RawContent))
             {
+                text.Lines = new List<string>();
                 text.Sentences = new List<string>();
                 text.Words = new List<string>();
                 return;
             }
+
+            text.Lines = text.RawContent
+                .Split(new[] { "\r\n", "\n", "\r" }, StringSplitOptions.None)
+                .ToList();
 
             var rawSentences = Regex.Split(text.RawContent.Trim(), @"(?<=[.!?…])\s+");
             text.Sentences = rawSentences
@@ -29,7 +34,7 @@ namespace Laba3
 
             var tokens = Regex.Split(text.RawContent.ToLowerInvariant(), @"[^a-zа-яё]+");
             text.Words = tokens
-                .Where(w => w.Length > 1)
+                .Where(w => !string.IsNullOrEmpty(w))
                 .ToList();
         }
     }

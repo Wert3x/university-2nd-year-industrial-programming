@@ -55,6 +55,10 @@ namespace Laba3
 
             processor.ExportToXml(text, outputPath);
             Console.WriteLine($"Saved results to {outputPath}");
+
+            Console.WriteLine();
+            Console.WriteLine("Concordance:");
+            Console.Write(text.FormatConcordance());
         }
     }
 }
